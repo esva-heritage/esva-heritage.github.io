@@ -99,11 +99,21 @@ font-size: 32px !important;
 }
 
 
-/* Improve footer text spacing */
+
+/* Improve footer text spacing and sizing */
+
+.footer {
+    height: auto !important;
+    min-height: 100px;
+    padding: 25px 20px !important;
+    box-sizing: border-box;
+}
 
 .footer-description {
-    line-height: 1.3 !important;
+    max-width: 1000px;
     margin: 0 auto;
+    padding: 0 10px;
+    line-height: 1.3 !important;
 }
 
 .footer-description a {
