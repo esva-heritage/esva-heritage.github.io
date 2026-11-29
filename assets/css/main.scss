@@ -100,24 +100,28 @@ font-size: 32px !important;
 
 
 
-/* Improve footer text spacing and sizing */
+
+/* Footer text spacing and sizing */
 
 .footer {
     height: auto !important;
-    min-height: 100px;
-    padding: 25px 20px !important;
+    min-height: 0 !important;
+    padding: 12px 20px !important;
     box-sizing: border-box;
 }
 
 .footer-description {
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 0 auto !important;
     padding: 0 10px;
     line-height: 1.3 !important;
 }
 
 .footer-description a {
+    display: block;
     line-height: 1.3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
 
