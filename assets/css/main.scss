@@ -76,6 +76,16 @@ font-size: 32px !important;
     color: #AB333D !important;
 }
 
+
+/* Change navigation text color when hovering */
+
+.site-header .menu-list a.menu-link:hover,
+.site-header .dropdown-content a.menu-link:hover {
+
+    color: #AB333D !important;
+
+}
+
 .photo-credit {
     margin-top: -15px;
     margin-bottom: 25px;
