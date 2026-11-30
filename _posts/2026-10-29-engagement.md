@@ -10,7 +10,7 @@ image_alt: "View of the Onancock Hopkins and Brother Store; a Victorian store fr
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Image of Onancock Hopkins and Brother Store provided by Eastern Shore of Virginia Tourism
+    Photo credit: Image of Onancock Hopkins and Brother Store provided by the Eastern Shore of Virginia Tourism Commission
   </figcaption>
 </figure>
 
