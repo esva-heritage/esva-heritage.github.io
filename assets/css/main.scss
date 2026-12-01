@@ -98,7 +98,20 @@ font-size: 32px !important;
     font-style: italic;
 }
 
+/* Formatting for interactive map attribution */
+.map-credit {
+    margin-top: 12px;
+    margin-bottom: 30px;
+    text-align: right;
+    position: relative;
+    z-index: 1;
+}
 
+.map-credit figcaption {
+    font-size: 12px;
+    color: #777777;
+    font-style: italic;
+}
 
 
 /* Footer text spacing and sizing */
