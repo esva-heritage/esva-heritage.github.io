@@ -15,16 +15,16 @@
 5. [Configuration](#configuration)
    1. [Site Variables](#site-variables)
    2. [Posts](#posts)
-   3. [Managing navigation and site settings](#Managing-navigation-and-site-settings)
-   4. [Adding images and photo credits](#Adding-images-and-photo-credits)
-   5. [Updating the interactive map and engagement form](#Updating-the-interactive-map-and-engagement-form)
-   6. [Publishing Changes](#Publishing-Changes)
+   3. [Understanding the homepage](#Understanding-the-homepage)
+   4. [Managing navigation and site settings](#Managing-navigation-and-site-settings)
+   5. [Adding images and photo credits](#Adding-images-and-photo-credits)
+   6. [Updating the interactive map and engagement form](#Updating-the-interactive-map-and-engagement-form)
+   7. [Publishing Changes](#Publishing-Changes)
 6. [Features](#features)
    1. [Disqus](#disqus)
-   2. [RSS Feeds](#rss-feeds)
-   3. [Social Media Icons](#social-media-icons)
-   4. [Syntax Highlighting](#syntax-highlighting)
-   5. [Markdown](#markdown)
+   2. [Social Media Icons](#social-media-icons)
+   3. [Syntax Highlighting](#syntax-highlighting)
+   4. [Markdown](#markdown)
 7. [Credits and License](#credits-and-license)
 
 
@@ -106,17 +106,21 @@ A typical post front matter block in this repository looks like:
 
 ```
 ---
-layout:
-title:
-author:
-categories:
-tags: []
-image:
+layout: post
+title: "The Study: Our Heritage's National Significance"
+author: "ESVA Heritage"
+categories: resources
+tags: [esva]
+image: ESVA_study.jpg
+image_alt: "Description of what is visible in the photograph."
 ---
 ```
 
-`layout` specifies which layout to use, `title` is the page or post title, `categories` can be used to better organize your posts, `tags` are used when generating related posts based on the topic of the post, and `image` specifies which images to use. Have a look at some posts in the `_posts` directory to see how these variables are set.
+layout identifies the layout used to display the content. title determines the page heading, while author identifies the content's author. categories and tags provide organizational information. image identifies the featured image stored in assets/img/, and image_alt provides alternative text describing that image. Whenever a featured image is included, provide meaningful alternative text.
 
+### Understanding the homepage
+
+The homepage is generated automatically using the posts in the _posts directory. The index.html file identifies the homepage layout, while _layouts/home.html and _includes/featured-post.html control how the featured sections appear. To add or update a section displayed on the homepage, edit the corresponding post in _posts/. You generally do not need to edit index.html when making routine content changes.
 
 ### Managing navigation and site settings
 
@@ -133,9 +137,16 @@ image:
    ![A description of what is visible in the photograph](/assets/img/example-image.jpg)
    ```
 
-3. Write useful alternative text that conveys the image's relevant content. Avoid using a filename or generic wording as the description.
-4. Add a visible photo credit near the image when a credit is required. Include the photographer, organization, archive, or other source as appropriate, and make sure the credit is accurate.
-5. Check that the image loads on the published website and that it displays properly on mobile and desktop screens.
+3. Write useful alternative text that conveys the image's relevant content. Avoid using a filename or generic wording as the description. 
+5. Add a visible photo credit near the image when a credit is required. Include the photographer, organization, archive, or other source as appropriate, and make sure the credit is accurate. The code for the photo credit goes as follows:
+
+ <figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image provided by the appropriate organization.
+  </figcaption>
+</figure>
+
+6. Check that the image loads on the published website and that it displays properly on mobile and desktop screens.
 
 Do not assume that an image is free to reuse simply because it is available online. Confirm usage rights and retain any required attribution.
 
@@ -166,22 +177,6 @@ Allow the GitHub Pages build to complete, then review the live website to confir
 
 Millennial supports comments at the end of posts through [Disqus](https://disqus.com/). In order to activate Disqus commenting, set `disqus.comments` to true in the `_data/settings.yml` file. If you do not have a Disqus account already, you will have to set one up, and create a profile for your website. You will be given a `disqus_shortname` that will be used to generate the appropriate comments sections for your site. More information on [how to set up Disqus](http://www.perfectlyrandom.org/2014/06/29/adding-disqus-to-your-jekyll-powered-github-pages/). Currently, Disqus commenting is disabled.
 
-
-### RSS Feeds
-
-Atom is supported by default through [jekyll-feed](https://github.com/jekyll/jekyll-feed). With jekyll-feed, you can set configuration variables such as 'title', 'description', and 'author', in the `_config.yml` file.
-
-RSS 2.0 is also supported through [RSS auto-discovery](http://www.rssboard.org/rss-autodiscovery). The `rss-feed.xml` file (based on the template found at [jekyll-rss-feeds](https://github.com/snaptortoise/jekyll-rss-feeds)) that the feed path points to when using RSS 2.0 is automatically generated based on the appropriate configuration variables found in `_data/settings.yml`.
-
-To use RSS 2.0, ensure the following is done:
-
-* Uncomment the last two lines in the `_config.yml` file.
-
-* In `_data/settings.yml`, under 'social', comment out the rss-square that points to `feed.xml`, and uncomment the rss-square that points to `rss-feed.xml`.
-
-* In `_includes/head.html`, comment out `{% feed_meta %}` and uncomment the line under the RSS 2.0 comment.
-
-Atom is currently enabled and RSS 2.0 is an optional, unconfigured alternative.
 
 ### Social Media Icons
 
