@@ -138,25 +138,31 @@ font-size: 32px !important;
 }
 
 
+
+/* Community story credits */
+
 .story-credits {
   margin-top: 20px;
   margin-bottom: 30px;
-  padding: 12px 16px;
-  background-color: #f5f5f5;
-  border-left: 3px solid #b8b8b8;
-  font-size: 0.9em;
+  text-align: right;
 }
 
 .story-credits h3 {
-  font-size: 1.1em;
-  margin-top: 0;
-  margin-bottom: 8px;
+  font-size: 12px;
+  color: #777777;
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 5px;
 }
 
 .story-credits p {
-  margin-bottom: 5px;
+  font-size: 12px;
+  color: #777777;
+  font-style: italic;
+  margin: 0;
   line-height: 1.5;
 }
+
 
 
 
