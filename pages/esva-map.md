@@ -1,3 +1,11 @@
+---
+layout: category
+title: ESVA Map
+category: Map
+permalink: /ESVA-map
+---
+
+
 Explore the Shore, and browse through our selected curation of historic sites, markers, and cultural sites that all contribute to the rich narrative that makes the Shore the amazing place it is. Explore familiar sights and new destinations in this interactive map format. 
 
 <arcgis-embedded-map
