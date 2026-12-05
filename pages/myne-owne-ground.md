@@ -3,7 +3,15 @@ layout: page
 title: "'Myne Owne Ground': African American Land Heritage"
 category: page
 permalink: /myne-owne-ground/
+image: African-American-farmer.jpg
+image_alt: "COMPLETE THIS LATER"
 ---
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image of African American farmer provided by Cara Burton
+  </figcaption>
+</figure>
+
 
 A recent study by African lawyers calculated the financial loss of this land in a county-by-county research, estimating that from 1920-1997 the value of the land lost was $326 billion.  The authors of the study write, “We don’t include other potential benefits to land ownership in our estimate, such as the ability of landowners to have more control over their labor and free time, more access to capital to invest in other business ventures, and more resources to provide access to high-quality education for their children so the next generation could experience upward mobility.”
 
