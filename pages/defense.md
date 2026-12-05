@@ -22,9 +22,7 @@ A local preservationist is working with NASA to move the 1936  U.S. Coast Guard 
 
 Today, the Wallops complex includes a public NASA Visitor Center which provides historic exhibits and programs as well as rocket launch events.  The rocket launches, particularly the large Antares rockets, attract crowds including visitors from out-of-state and also scientists and business partners from all over the world.  M.A.R.S. (Mid-Atlantic Regional Spaceport) is a new joint venture that leases property on the southern end of Wallops Island for commercial launches.  The entire area is on the seaside and vulnerable to coastal water intrusion, however, its proximity to the ocean, Hampton Roads, and northern Virginia NASA offices make it an ideal location for its supporting America’s space programs for generations to come.  While the rest of the Eastern Shore is not used for military defense now, the Wallops facility continues to grow impacting the surrounding landscape and community.
 
-Do you consider the history of NASA-Wallops part of the Shore’s history? Y/N
-Have you ever been to the NASA-Wallops Visitor Center? Y/N
-How can we better celebrate the Shore’s role in military defense and space exploration?
 
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUQUVFQVNNTjlBRlVORTdFRU9WM1FMVThSRi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
 
