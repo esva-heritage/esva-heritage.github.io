@@ -5,7 +5,7 @@ category: page
 permalink: /gatherings/
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/Keller-fair.jpg)
+![COMPLETE ALT TEXT LATER](/assets/img/Keller-Fair.jpg)
 
 <figure class="photo-credit">
   <figcaption>
