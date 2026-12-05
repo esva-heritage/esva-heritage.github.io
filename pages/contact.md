@@ -19,10 +19,5 @@ The wharves and related boatyards damaged the shorelines and encouraged rapid er
 
 Every landscape changes over time with its geologic story.  The Shore’s change is compounded by the rigors (torbidity) of tides, ocean currents, and the absence of rock.  The ESVA is made up of sand over a layer of clay; sand that shifts and filters.  The forces of nature constantly shape and reshape the sand.  Humans find sand much easier to manipulate than rock, making dam building, digging irrigation ponds and wells, and filling-in salt-marsh easy, even with the simple colonial technology available.
 
-Have you seen changes in the Shore’s landscape in your time living here? Y/N
-
-Do you think the Shore’s landscape looks better than it did fifty years ago? Y/N
-
-Why?
-
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUOUhaNVRGVzJUV0xCNFFCNzFSRUgxUUFVTy4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
