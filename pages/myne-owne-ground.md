@@ -24,10 +24,4 @@ Treherneville suffered an enormous setback when the expansion of Route 13 to fou
 
 Today, the hamlet remains as a community of homes and two churches.  Thelonius Cook, an enterprising farmer, has returned to his family farm just north of Treherneville.  He has one-handedly resurrected the cultivation of his seven acres using African American agricultural techniques.  Cook was the 2022 Minority Farmer of the Year awardee by the United States Department of Agriculture Natural Resources Conservation Service.  His farm, Mighty Thundercloud Edible Forest, uses sustainable farming and recognizes the need to preserve the land for future generations.  Cook’s visibility in the media has raised awareness of the challenges for African American farmers and his enthusiastic charisma is attracting converts to his heritage-based farm life.
 
-Is this an accurate summary of land ownership on the Shore? Y/N
-
-Do you think small-scale farming improves our landscape? Y/N
-
-Do you think young people are interested in learning about farming (agriculture or aquaculture)? Y/N
-
-What change would you like to see to preserve our farming heritage?
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUMDkzMEdVTlRKS09CQlBaTExPNlQ4RVE1RC4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
