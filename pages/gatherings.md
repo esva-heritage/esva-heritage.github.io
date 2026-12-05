@@ -22,6 +22,4 @@ The Weirwood Fair, was sponsored by the Central Northampton Agricultural Industr
 
 The Weirwood Fair was held in the second week of August and the third week in Tasley.   Carnival ride vendors were then able to serve both fairs while on the Shore.  The ferris wheel was a highlight. Expatriates would come back to the Shore for these fairs to visit with family and friends.  Churches and community groups would have tents for vending.  Benches stretched the middle of the rows of tents for visitors to sit, mingle, and partake of the homemade foods that were sold.  The fair also had a dance hall that brought in “brand” name groups from out of town.   
 
-Do you attend Eastern Shore of Virginia carnivals or fairs? Y/N
-
-What would be a good theme for a new fair?
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUOVlKUThYRURMRTBVUU1VOThVS0tVRERYSi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
