@@ -5,6 +5,15 @@ category: page
 permalink: /people-across-the-water/
 ---
 
+
+![COMPLETE ALT TEXT LATER](/assets/img/Gingaskin-plat.jpg)
+
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Plat image provided by Cara Burton
+  </figcaption>
+</figure>
+
 Eastern Shore of Virginia (ESVA) First People relations with Europeans were unique in comparison to other tribal communities in North America.  The Accomacks and Occohannocks had “early, friendliness, loss of land, and reservations kept and then relinquished.  Only one element,” writes historian Helen Rountree, “so common elsewhere, was missing on the Virginia Eastern Shore:  the Accomacks and Occohannocks never went to war with the whites.  Yet they went through the same historical process—at a faster pace—that more warlike people did.”  Yes, the Accomacks here did have conflict with Europeans, but they did not wage war.
 
 **Indiantown:  The Reservation & Gingaskins**
