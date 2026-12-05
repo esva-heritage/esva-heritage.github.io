@@ -1,0 +1,33 @@
+---
+layout: page
+title: "The People Across the Water: The First People – Accawmackes, Occohannocks, et. al."
+permalink: /the-shore/people-across-the-water/
+---
+
+<!-- Add the chapter's featured image here when Cara provides the photographs. -->
+
+Eastern Shore of Virginia (ESVA) First People relations with Europeans were unique in comparison to other tribal communities in North America. The Accomacks and Occohannocks had “early, friendliness, loss of land, and reservations kept and then relinquished. Only one element,” writes historian Helen Rountree, “so common elsewhere, was missing on the Virginia Eastern Shore: the Accomacks and Occohannocks never went to war with the whites. Yet they went through the same historical process—at a faster pace—that more warlike people did.” Yes, the Accomacks here did have conflict with Europeans, but they did not wage war.
+
+**Indiantown: The Reservation & Gingaskins**
+
+Soon after ESVA land became patented, pressure on the Accomacks and Occohannocks tightened. They routinely were squeezed off their land. By 1640, the Accomacks were promised 1,500 acres for a reservation in Northampton County on Thomas Savage’s land. Thence forward, the Accomacks were known as the “Gingaskins.” Fortunately, while there is little material evidence of 17th century First People of the Shore, we do have the oldest continuous courthouse records in the United States. The tensions and land transactions of the Accomacks/Gingaskins and other ESVA tribes are evidenced in these official records. By 1705, after years of harassment and court challenges, the reservation’s borders had changed and was reduced to 690 acres that had about thirty family homesteads. By 1813, the reservation was dissolved after a series of racist laws were enacted with the intent of further marginalizing the Gingaskins.
+
+In the eighteenth century, “the Gingaskin Indians became somewhat more anglicized…(They) acquired English surnames, which probably accompanied the (undocumented) demise of the Accomac Indian language.” What troubled their Anglo-neighbors was the inter-racial marriages with African Americans and the growing population of free blacks residing on the Gingaskin reservation. “By the late 1700s…residents bore the surnames of some of the Shore’s oldest Free Negro families: Carter and Weeks, Collins and Press, Francis and Stephens, Drighouse/Driggus, and Beavans/Bivins/[Bibbins].” The off-spring of these married couples would be considered colored/”mullato” under the law, thus not having the same rights as “full-blooded” Gingaskins.
+
+The Virginia legislature crafted a means to dissolve the reservation by apportioning the reservation to “full-blooded” Gingaskins. “By July 11, 1814, Gingaskin [Reservation] had been divided into lots of 25.5 acres each and distributed among 27 families and individuals who were judged to be sufficiently ‘Indian.’ Once they owned their individual lots, the Gingaskin Indians were officially detribalized and legally on their own. Land that was formerly untaxed was now taxable. Far more important to neighboring whites, it was now saleable.”
+
+---
+
+## Share Your Thoughts
+
+**Were you aware of this Eastern Shore history?**
+
+Yes / No
+
+**Do you think this is an important story to tell?**
+
+Yes / No
+
+**Why?**
+
+_Please share your response._
