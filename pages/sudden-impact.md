@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Sudden Impact: The Cheasapeake Bay Bolide (Meteor) Crater"
+title: "Sudden Impact: The Chesapeake Bay Bolide (Meteor) Crater"
 category: page
 permalink: /sudden-impact/
 ---
