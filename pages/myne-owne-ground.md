@@ -3,8 +3,6 @@ layout: page
 title: "'Myne Owne Ground': African American Land Heritage"
 category: page
 permalink: /myne-owne-ground/
-image: African-American-farmer.jpg
-image_alt: "COMPLETE THIS LATER"
 ---
 
 ![COMPLETE ALT TEXT LATER](/assets/img/African-American-farmer.png)
