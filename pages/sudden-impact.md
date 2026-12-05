@@ -5,7 +5,7 @@ category: page
 permalink: /sudden-impact/
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/crater.jpg)
+![COMPLETE ALT TEXT LATER](/assets/img/Crater.jpg)
 
 <figure class="photo-credit">
   <figcaption>
