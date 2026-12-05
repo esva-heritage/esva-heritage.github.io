@@ -1,5 +1,5 @@
 ---
-layout: category
+layout: page
 title: ESVA Map
 category: Map
 permalink: /ESVA-map
