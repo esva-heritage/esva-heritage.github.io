@@ -26,9 +26,6 @@ Disrupted Coastal Aquifers.  “Another consequence of the bolide is that all gr
 
 In short, the impact crater created a long-lasting topographic depression, which helped determine the eventual location and geography of Chesapeake Bay, impacted all animal and plant life that grew there, and molded the cultural landscape.  This unique creation story helps us to understand the Shore’s landscape.  It gives us a glimpse into the lives of the First Nation people that lived on this isolated peninsula for over 17,000 years, even though they left no written record of their own.  Today, the impact of the crater threatens the fresh water aquifer’s that local residents and industry rely on.  With each new full moon or storm, flood tides threaten the historic resources and current homes of the Shore’s residents, due to this geologic impact 35 million years ago.
 
-Survey questions:
-Were you aware of this Eastern Shore history? Y/N
-Do you think this is an important story to tell? Y/N
-Why? 
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUNUVCNjBZTzAxWlZTNzVWREc2S05UV1lYTS4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
 
