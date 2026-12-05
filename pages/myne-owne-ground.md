@@ -6,6 +6,9 @@ permalink: /myne-owne-ground/
 image: African-American-farmer.jpg
 image_alt: "COMPLETE THIS LATER"
 ---
+
+![COMPLETE ALT TEXT LATER](/assets/img/African-American-farmer.jpg)
+
 <figure class="photo-credit">
   <figcaption>
     Photo credit: Image of African American farmer provided by Cara Burton
