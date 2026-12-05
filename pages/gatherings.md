@@ -5,6 +5,15 @@ category: page
 permalink: /gatherings/
 ---
 
+![COMPLETE ALT TEXT LATER](/assets/img/Keller-fair.jpg)
+
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image of fair provided by Cara Burton
+  </figcaption>
+</figure>
+
+
 The Eastern Shore of Virginia has had a series of festivals, fairs, and carnivals.  They do seem to come and go, thought the, Eastern Shore Agricultural Fair, aka “Keller Fair,” (1875-1957) is likely the most famous.  In James Egbert Mears wrote that it was “the oldest, continuous agricultural fair in the United States…”   Mears considered 1875 the first year, being the year the “all-day picnic, with free lunch, provided by the Eastern Shore Grange” (p. 619) took place.  That event, too, was agriculture focused and grew to purchase property and form a stock corporation, in this case the Eastern Shore Agricultural Association (November 1, 1894).   These agricultural fairs were designed to exhibit products from the farm, home, and schools while providing wholesome entertainment for families and visitors.  Because the organizers wanted to include horse racing, it had to move from the religious-based site of the Turlington Camp Ground, in Melfa, to the site in Keller.  The track is still visible today in aerial images and when one drives on Racetrack Road (Route 626) which intersects Keller Fair Road (Route 696) on the east side of Route 13 in Keller.
 
 Fairs were segregated and the African American communities were successful in creating their own fairs, with very similar activities to those organized by the whites. Horse racing and musical entertainment attracted many.  The Weirwood Fair (Northampton County) and the Tasley Fair (Accomack County) were the more popular and organized.   The Central Agricultural Fair Association purchased land in Tasley, across the street from the (white) Peninsula Fair Grounds , in August 1899.  
