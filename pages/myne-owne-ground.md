@@ -7,7 +7,7 @@ image: African-American-farmer.jpg
 image_alt: "COMPLETE THIS LATER"
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/African-American-farmer.jpg)
+![COMPLETE ALT TEXT LATER](/assets/img/African-American-farmer.png)
 
 <figure class="photo-credit">
   <figcaption>
