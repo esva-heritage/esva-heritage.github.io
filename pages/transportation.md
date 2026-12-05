@@ -17,8 +17,4 @@ Not long after, Route 13 was widened to be two northbound and two southbound lan
 
 Recognizing the tourism potential of the national highway system, the “Ocean Highway” driving trail was created and included the Eastern Shore.  The 1938 Federal Writers’ Project, as part of a Works Progress Administration, wrote a tourist guidebook to promote travel to beach communities from New Brunswick, New Jersey to Jacksonville, Florida.  One of the The Ocean Highway’s chapters includes Route 13 and describes the culture, history, landmarks, and foodways of the Shore.   Drivers needed to use the ferry to cross the Chesapeake Bay until 1964, when the Chesapeake Bay Bridge Tunnel was built in 1964.  Ironically, five of the Chesapeake Bay Ferry Commission ships were purchased by the Delaware River and Bay Authority. They then created ferry service from Cape May, New Jersey to Lewes, Delaware, which officially began on July 1, 1964, and provided an alternative route in the Ocean Highway.  
 
-Do you think Route 13 through Accomack and Northampton is a scenic drive from New Jersey to Florida? Y/N
-
-Do you think a larger Route 13 Visitor Center would improve tourism for the Shore?  Y/N
-
-What would an improved Visitor Center have?
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdURVlKN0g2M01PTTc5OE0yTENRQ0IyTk85Uy4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
