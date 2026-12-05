@@ -7,6 +7,13 @@ permalink: /sudden-impact/
 
 ![COMPLETE ALT TEXT LATER](/assets/img/crater.jpg)
 
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image of crater provided by Cara Burton
+  </figcaption>
+</figure>
+
+
 A spectacular geological event took place on the Atlantic margin of North America about 35 million years ago in the late part of the Eocene Epoch that helped mold the mid-Atlantic coastal regions. Sea level was unusually high everywhere on Earth, and the ancient shoreline of the Virginia region was somewhere in the vicinity of where Richmond is today. From the far reaches of space, a bolide (large meteor, comet or asteroid), three to five kilometers (1.8 to 3.1 miles) in diameter, crashed just off what is now the town of Cape Charles, beneath the southern part of Chesapeake Bay. 
 
 **How did this object from outer space affect the Shore landscape and resources?**
