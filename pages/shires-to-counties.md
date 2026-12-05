@@ -16,8 +16,5 @@ The large farms were able to have the assets to buy new farm equipment---which w
 
 The legacy of Virginia’s entail system is still seen today with a culture of generational land ownership.  Accomack has seventeen Century Farms and Northampton seven, as defined by the Virginia Department of Agricultural and Consumer Services.  The Virginia Century Farm Program celebrates farms that have been in continuous operation by the same family for at least 100 years.  Only two of these farms are under conservation easement.
 
-Is this an accurate summary of land ownership on the Shore? Y/N
-
-What would you change?
-
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdURUw1UFdNTjVFSEMyUjFVUFMxWEZPMlhESi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
