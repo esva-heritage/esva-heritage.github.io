@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "“Myne Owne Ground": African American Land Heritage"
+title: "'Myne Owne Ground': African American Land Heritage"
 category: page
 permalink: /myne-owne-ground/
 ---
@@ -22,5 +22,3 @@ Do you think small-scale farming improves our landscape? Y/N
 Do you think young people are interested in learning about farming (agriculture or aquaculture)? Y/N
 
 What change would you like to see to preserve our farming heritage?
-
-
