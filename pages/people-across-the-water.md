@@ -24,10 +24,7 @@ In the eighteenth century, “the Gingaskin Indians became somewhat more anglici
 
 The Virginia legislature crafted a means to dissolve the reservation by apportioning the reservation to “full-blooded” Gingaskins.  “By July 11, 1814, Gingaskin [Reservation] had been divided into lots of 25.5 acres each and distributed among 27 families and individuals who were judged to be sufficiently ‘Indian.’  Once they owned their individual lots, the Gingaskin Indians were officially detribalized and legally on their own.  Land that was formerly untaxed was now taxable.  Far more important to neighboring whites, it was now saleable.”
 
-Survey questions:
-Were you aware of this Eastern Shore history? Y/N
-Do you think this is an important story to tell? Y/N
-Why? 
+<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUREZOSVMySU05VFRENTk5WlVTRkJHWENTVi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
 
 
