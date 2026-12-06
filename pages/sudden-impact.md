@@ -3,6 +3,7 @@ layout: page
 title: "Sudden Impact: The Chesapeake Bay Bolide (Meteor) Crater"
 category: page
 permalink: /sudden-impact/
+author: "Cara Burton"
 ---
 
 ![Cover of a 1999 USGS survey report featuring a map outlining Virginia’s Eastern Shore and surrounding areas, including Norfolk, Virginia Beach, the James River, and the York River](/assets/img/Crater.jpg)
