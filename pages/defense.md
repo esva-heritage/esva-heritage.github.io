@@ -39,11 +39,7 @@ Today, the Wallops complex includes a public NASA Visitor Center which provides 
 
 <div class="story-sources">
 
-<p>Source 1 citation in your preferred format.</p>
-
-<p>Source 2 citation in your preferred format.</p>
-
-<p>Source 3 citation in your preferred format.</p>
+<p>“Reconnaissance Architectural Survey of the Goddard Space Flight Center’s Wallops Flight Facility, Accomack County, Virginia.” National Aeronautics and Space Administration, June 2018.</p>
 
 </div>
 
