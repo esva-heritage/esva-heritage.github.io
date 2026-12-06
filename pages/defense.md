@@ -4,6 +4,15 @@ title: "Defending the Nation: Shaping a Strategic Coastal Position for Military 
 category: page
 permalink: /defense/
 ---
+
+![Wallops Flight Facility command center with approximately 13 people seated at computer workstations, monitoring individual screens as large overhead displays show data, maps, and other visual information](/assets/img/Wallops-Flight-Facility-1988.png)
+
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image of Wallops Flight Facility in 1988 provided by the Eastern Shore of Virginia Historical Society
+  </figcaption>
+</figure>
+
 **A New Dominion**
 
 NASA surveyed its Wallops Flight Facility in both 2004 and 2011 for historic assets on its property.  The reports give comprehensive overviews of history in the area as well as the current status, at the time, of NASA’s plans.  “In 1981, Wallops Flight Center was consolidated with the Goddard Space Flight Facility and renamed the Wallops Flight Facility. WFF became NASA’s primary facility on suborbital programs. In the 1990s, the facility’s mission expanded to include shuttle-based and small orbital projects. It continued its relationships with universities, government programs, and commercial clients, and also continued its research into atmospheric conditions and weather… [In 2005 specific programs were updated to include], “developing new technologies and applications for WFF cameras, developing, manage, and employ new suborbital missions, and developing earth science measurements to support global climate change and coast research.”  
