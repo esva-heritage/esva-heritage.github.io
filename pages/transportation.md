@@ -24,11 +24,9 @@ Recognizing the tourism potential of the national highway system, the “Ocean H
 
 <div class="story-sources">
 
-<p>Source 1 citation in your preferred format.</p>
+<p>Christian Holland, "Progress of Eastern Shore of Virginia Since the Construction of the Railroad" (1915), in The Countryside Transformed: The Railroad and the Eastern Shore of Virginia, 1870-1935, https://eshore.iath.virginia.edu/node/1881.</p>
 
-<p>Source 2 citation in your preferred format.</p>
-
-<p>Source 3 citation in your preferred format.</p>
+<p>Federal Writers' Project, The Ocean Highway: New Brunswick, New Jersey to Jacksonville, Florida, American Guide Series (New York: Modern Age Books, 1938).</p>
 
 </div>
 
