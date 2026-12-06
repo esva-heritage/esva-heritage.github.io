@@ -170,26 +170,36 @@ The homepage is generated automatically using the posts in the _posts directory.
 Do not assume that an image is free to reuse simply because it is available online. Confirm usage rights and retain any required attribution.
 
 
-### Updating the Engagement Form and Historical Chapters
+### Updating the Engagement Forms and Historical Chapters
 
-**Engagement Form**
+**Community Engagement Form**
 
 The Community Engagement page contains an embedded Microsoft Forms questionnaire that allows visitors to contribute information to the feasibility study.
 
-The form itself is managed through Microsoft Forms. To change its questions or response settings, edit the form through its Microsoft Forms account. The iframe embedded in `_posts/2026-10-29-engagement.md` controls how the form appears on the website.
+The form is managed through Microsoft Forms. To change its questions or response settings, edit the form through its Microsoft Forms account. The iframe embedded in `_posts/2026-10-29-engagement.md` controls how the form appears on the website.
 
-When replacing or updating the form, preserve the appropriate embed settings and verify that the form loads and accepts responses on the published website.
+**Historical Chapter Forms**
 
-**Historical Overview Chapters**
+Each of the eight historical overview chapters also contains its own embedded Microsoft Forms questionnaire. These forms allow visitors to provide feedback specific to the historical topics covered in each chapter.
 
-The individual historical chapters linked from The Shore page are stored in the `pages/` directory.
+To update a chapter's questionnaire:
 
-To update an existing chapter, edit its corresponding Markdown file. To add a new chapter:
+1. Edit the appropriate Microsoft Form to change its questions or response settings.
+2. Locate the corresponding Markdown file in the `pages/` directory.
+3. If the embed code needs to be replaced, update the iframe at the bottom of that chapter's Markdown file using the new embed code from Microsoft Forms.
+4. Verify that the correct form appears on the corresponding chapter page and that it accepts responses.
 
-1. Create a new Markdown file in `pages/`.
+Each chapter has its own unique form and embed code. Do not reuse the embed code from another chapter.
+
+**Adding Historical Chapters**
+
+To add a new historical chapter:
+
+1. Create a new Markdown file in the `pages/` directory.
 2. Include the appropriate front matter, including its title, layout, and permalink.
 3. Add a link to the new chapter in `_posts/2026-10-29-the-shore.md`.
-4. Check that the link works and that any included images display correctly on the published website.
+4. Create and embed a corresponding Microsoft Forms questionnaire if chapter-specific feedback is desired.
+5. Check that the page, images, credits, and embedded form display correctly on the published website.
 
 Each chapter should include meaningful alternative text for images and appropriate photo credits.
 
