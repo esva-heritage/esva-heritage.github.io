@@ -25,12 +25,10 @@ Every landscape changes over time with its geologic story.  The Shore’s change
 ### Sources
 
 <div class="story-sources">
+  
+<p>Clark, Charles Branch. 1950. “The Eastern Shore of Maryland and Virginia.” New York: Lewis Historical Pub. Co.</p>
 
-<p>Source 1 citation in your preferred format.</p>
-
-<p>Source 2 citation in your preferred format.</p>
-
-<p>Source 3 citation in your preferred format.</p>
+<p>Jennings Cropper Wise, Ye Kingdome of Accawmacke; or, The Eastern Shore of Virginia in the Seventeenth Century (Richmond, VA: Bell Book and Stationery Co., 1911), 9.</p>
 
 </div>
 
