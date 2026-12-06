@@ -5,7 +5,7 @@ category: page
 permalink: /gatherings/
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/Keller-Fair.jpg)
+![Five horses on the Keller fair track as spectators gather around the track and sit in a shaded pavilion](/assets/img/Keller-Fair.jpg)
 
 <figure class="photo-credit">
   <figcaption>
