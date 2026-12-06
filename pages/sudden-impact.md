@@ -5,7 +5,7 @@ category: page
 permalink: /sudden-impact/
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/Crater.jpg)
+![Cover of a USGS survey report featuring a map outlining Virginia’s Eastern Shore and surrounding areas, including Norfolk, Virginia Beach, the James River, and the York River](/assets/img/Crater.jpg)
 
 <figure class="photo-credit">
   <figcaption>
