@@ -9,7 +9,7 @@ permalink: /sudden-impact/
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Image of crater provided by Cara Burton
+    Photo credit: Image of the impacts of crater on the Eastern Shore of Virginia provided by Cara Burton and created by USGS
   </figcaption>
 </figure>
 
