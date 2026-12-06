@@ -9,7 +9,7 @@ permalink: /gatherings/
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Image of fair provided by Cara Burton
+    Photo credit: Image of Keller fair provided by Kirk Mariner Collection at the ESVA Heritage Center
   </figcaption>
 </figure>
 
