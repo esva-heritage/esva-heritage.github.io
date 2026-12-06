@@ -157,7 +157,7 @@ The homepage is generated automatically using the posts in the _posts directory.
    ```
 
 3. Write useful alternative text that conveys the image's relevant content. Avoid using a filename or generic wording as the description. 
-5. Add a visible photo credit near the image when a credit is required. Include the photographer, organization, archive, or other source as appropriate, and make sure the credit is accurate. The code for the photo credit goes as follows:
+4. Add a visible photo credit near the image when a credit is required. Include the photographer, organization, archive, or other source as appropriate, and make sure the credit is accurate. The code for the photo credit goes as follows:
 
  <figure class="photo-credit">
   <figcaption>
@@ -165,7 +165,7 @@ The homepage is generated automatically using the posts in the _posts directory.
   </figcaption>
 </figure>
 
-6. Check that the image loads on the published website and that it displays properly on mobile and desktop screens.
+5. Check that the image loads on the published website and that it displays properly on mobile and desktop screens.
 
 Do not assume that an image is free to reuse simply because it is available online. Confirm usage rights and retain any required attribution.
 
@@ -200,6 +200,15 @@ To add a new historical chapter:
 3. Add a link to the new chapter in `_posts/2026-10-29-the-shore.md`.
 4. Create and embed a corresponding Microsoft Forms questionnaire if chapter-specific feedback is desired.
 5. Check that the page, images, credits, and embedded form display correctly on the published website.
+
+Sample Historical Chapter front matter:
+
+---
+layout: page
+title: "New Historical Chapter"
+category: page
+permalink: /new-historical-chapter/
+---
 
 Each chapter should include meaningful alternative text for images and appropriate photo credits.
 
