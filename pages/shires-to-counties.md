@@ -27,6 +27,4 @@ The legacy of Virginia’s entail system is still seen today with a culture of g
 
 <p>John J. Zaborney, "The Domestic Slave Trade in Virginia," Encyclopedia Virginia, Virginia Humanities, last modified August 26, 2024, https://encyclopediavirginia.org/entries/slave-sales/.</p>
 
-<p>Source 3 citation in your preferred format.</p>
-
 </div>
