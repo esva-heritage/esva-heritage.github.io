@@ -15,11 +15,11 @@
 5. [Configuration](#configuration)
    1. [Site Variables](#site-variables)
    2. [Posts](#posts)
-   3. [Understanding the homepage](#Understanding-the-homepage)
-   4. [Managing navigation and site settings](#Managing-navigation-and-site-settings)
-   5. [Adding images and photo credits](#Adding-images-and-photo-credits)
-   6. [Updating the engagement form and historical chapters](#Updating-the-engagement-form-and-historical-chapters)
-   7. [Publishing Changes](#Publishing-Changes)
+   3. [Understanding the homepage](#understanding-the-homepage)
+   4. [Managing navigation and site settings](#managing-navigation-and-site-settings)
+   5. [Adding images and photo credits](#adding-images-and-photo-credits)
+   6. [Updating the engagement form and historical chapters](#updating-the-engagement-form-and-historical-chapters)
+   7. [Publishing Changes](#publishing-Changes)
 6. [Features](#features)
    1. [Disqus](#disqus)
    2. [Social Media Icons](#social-media-icons)
@@ -42,7 +42,7 @@ The website is intended to help residents, organizations, visitors, and other st
 The public website is organized around three primary sections:
 
 - **The Study** – Explains the National Heritage Area concept, why the Eastern Shore is considering designation, what a feasibility study involves, and answers frequently asked questions.
-- **The Shore** – Introduces the Eastern Shore's history, culture, and heritage through a collection of historical overview chapters. Topics include Indigenous history, European settlement, transportation, agriculture, community traditions, military history, and African American land heritage. Each chapter is maintained as an individual Markdown page in the pages directory.
+- **The Shore** – Introduces the Eastern Shore's history, culture, and heritage through a collection of historical overview chapters. Each chapter is maintained as an individual Markdown page in the pages directory.
 - **Community Engagement** – Describes why public participation matters, poses questions to help identify important places and underrepresented stories, and provides a way for community members to contribute to the study.
 
 The home page introduces the project and provides access to these sections. Site navigation and social media links are configured in `_data/settings.yml`.
@@ -114,7 +114,7 @@ When updating navigation links, make sure the URL corresponds to the permalink o
 
 ### Posts
 
-The primary sections are posts in _posts/, rather than files in a menu/ directory. The current examples are:
+The primary sections are posts in _posts/. The current examples are:
 - _posts/2026-10-29-the-study.md
 - _posts/2026-10-29-the-shore.md
 - _posts/2026-10-29-engagement.md
@@ -135,7 +135,7 @@ image_alt: "Description of what is visible in the photograph."
 ---
 ```
 
-layout identifies the layout used to display the content. title determines the page heading, while author identifies the content's author. categories and tags provide organizational information. image identifies the featured image stored in assets/img/, and image_alt provides alternative text describing that image. Whenever a featured image is included, provide meaningful alternative text.
+layout identifies the layout used to display the content. title determines the page heading, while author identifies the content's author. categories and tags provide organizational information. image identifies the featured image stored in assets/img/, and image_alt provides alternative text describing that image. Whenever a featured image is included, provide meaningful alternative text. To reorder posts, change the date in their filename.
 
 ### Understanding the homepage
 
@@ -203,12 +203,14 @@ To add a new historical chapter:
 
 Sample Historical Chapter front matter:
 
+```
 ---
 layout: page
 title: "New Historical Chapter"
 category: page
 permalink: /new-historical-chapter/
 ---
+```
 
 Each chapter should include meaningful alternative text for images and appropriate photo credits.
 
@@ -246,7 +248,7 @@ Millennial provides syntax highlighting through [fenced code blocks](https://hel
 
 ### Markdown
 
-As always, Jekyll offers support for GitHub Flavored Markdown, which allows you to format your posts using the [Markdown syntax](https://guides.github.com/features/mastering-markdown/). Examples of these text formatting features can be seen below. You can find this post in the `_posts` directory as well as the `README.md` file.
+As always, Jekyll offers support for GitHub Flavored Markdown, which allows you to format your posts using the [Markdown syntax](https://guides.github.com/features/mastering-markdown/).
 
 
 ## Credits and License
