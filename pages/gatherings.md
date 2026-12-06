@@ -3,6 +3,7 @@ layout: page
 title: "Gatherings: Court Days, Camp Meetings, Fairs, Festivals, Carnivals, and Field Days"
 category: page
 permalink: /gatherings/
+author: "Cara Burton"
 ---
 
 ![Five horses on the Keller fair track as spectators gather around the track and sit in a shaded pavilion](/assets/img/Keller-Fair.jpg)
