@@ -3,6 +3,7 @@ layout: page
 title: "Getting Here, Leaving Here: Transportation Heritage"
 category: page
 permalink: /transportation/
+author: "Cara Burton"
 ---
 
 Note:  During the early 20th century, “cars” usually referred to train cars.  “Truck farming” is an old term used to describe produce farming, even before the motor truck was invented.
