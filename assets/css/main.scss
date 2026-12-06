@@ -158,19 +158,22 @@ font-size: 32px !important;
 
 /* Sources section at the bottom of historical stories */
 
+
+/* Sources formatting */
+
 .story-sources {
   font-size: 0.85em;
   line-height: 1.5;
 }
 
 .story-sources p {
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
-.story-sources h3 {
-  font-size: 1em;
-  margin-bottom: 12px;
+.story-sources p:last-child {
+  margin-bottom: 0;
 }
+
 
 
 
