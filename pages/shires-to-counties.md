@@ -3,6 +3,7 @@ layout: page
 title: "From Colonial Shires to Commonwealth Counties: 1776 to early 1800s"
 category: page
 permalink: /shires-to-counties/
+author: "Cara Burton"
 ---
 
 **Large Farms and Entailed Properties**
