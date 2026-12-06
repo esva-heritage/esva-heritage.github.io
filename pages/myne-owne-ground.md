@@ -9,7 +9,7 @@ permalink: /myne-owne-ground/
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Image of Thelonius Cook at Treherneville Farm provided by Cara Burton
+    Photo credit: Image of Thelonius Cook at Treherneville Farm provided by the Chesapeake Bay Foundation
   </figcaption>
 </figure>
 
