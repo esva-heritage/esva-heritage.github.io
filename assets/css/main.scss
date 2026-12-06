@@ -159,37 +159,19 @@ font-size: 32px !important;
 /* Sources section at the bottom of historical stories */
 
 .story-sources {
-  margin-top: 35px;
-  padding-top: 15px;
-  border-top: 1px solid #e0e0e0;
-  font-size: 0.9em;
-  line-height: 1.6;
+  font-size: 0.85em;
+  line-height: 1.5;
 }
 
-.story-sources h3 {
-  font-size: 1.05em;
-  font-weight: 600;
+.story-sources p {
   margin-bottom: 12px;
 }
 
-.story-sources ul {
-  padding-left: 20px;
-  margin-bottom: 0;
+.story-sources h3 {
+  font-size: 1em;
+  margin-bottom: 12px;
 }
 
-.story-sources li {
-  margin-bottom: 8px;
-}
-
-.story-sources a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.story-sources a:hover {
-  color: #a83232;
-}
 
 
 
