@@ -31,11 +31,7 @@ Today, the hamlet remains as a community of homes and two churches.  Thelonius C
 
 <div class="story-sources">
 
-<p>Source 1 citation in your preferred format.</p>
-
-<p>Source 2 citation in your preferred format.</p>
-
-<p>Source 3 citation in your preferred format.</p>
+<p>Dania V. Francis et al., "The Contemporary Relevance of Historic Black Land Loss," Human Rights Magazine, American Bar Association. https://www.americanbar.org/groups/crsj/resources/human-rights/archive/contemporary-relevance-historic-black-land-loss/.</p>
 
 </div>
 
