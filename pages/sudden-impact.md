@@ -28,3 +28,9 @@ In short, the impact crater created a long-lasting topographic depression, which
 
 <iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUNUVCNjBZTzAxWlZTNzVWREc2S05UV1lYTS4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
+
+Sources:
+National Park Service, "Climatic and Geological History of the Chesapeake," Captain John Smith Chesapeake National Historic Trail, last updated September 17, 2024, https://home.nps.gov/cajo/learn/nature/chesapeake-climate-history.htm.
+
+U.S. Geological Survey, The Chesapeake Bay Bolide Impact: A New View of Coastal Plain Evolution, USGS Fact Sheet 049-98 (1998), https://pubs.usgs.gov/fs/fs49-98/index.html.
+
