@@ -224,9 +224,8 @@ A typical update workflow is:
 2. Edit the relevant page, post, image, stylesheet, or configuration file.
 3. Preview the site locally with `bundle exec jekyll serve`.
 4. Check links, images, alternative text, photo credits, navigation, and embedded content.
-5. Commit and push the changes, then open a pull request for review when appropriate.
-6. Merge the approved changes into the branch configured for GitHub Pages publishing.
-7. Check the repository's **Actions** tab and **Settings → Pages** if the published site does not update or a build fails.
+5. Commit and push the changes.
+6. Check the repository's **Actions** tab and **Settings → Pages** if the published site does not update or a build fails.
 
 Allow the GitHub Pages build to complete, then review the live website to confirm that the changes appear as expected.
 
