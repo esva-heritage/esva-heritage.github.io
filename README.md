@@ -18,7 +18,7 @@
    3. [Understanding the homepage](#Understanding-the-homepage)
    4. [Managing navigation and site settings](#Managing-navigation-and-site-settings)
    5. [Adding images and photo credits](#Adding-images-and-photo-credits)
-   6. [Updating the interactive map and engagement form](#Updating-the-interactive-map-and-engagement-form)
+   6. [Updating the engagement form and historical chapters](#Updating-the-engagement-form-and-historical-chapters)
    7. [Publishing Changes](#Publishing-Changes)
 6. [Features](#features)
    1. [Disqus](#disqus)
@@ -42,7 +42,7 @@ The website is intended to help residents, organizations, visitors, and other st
 The public website is organized around three primary sections:
 
 - **The Study** – Explains the National Heritage Area concept, why the Eastern Shore is considering designation, what a feasibility study involves, and answers frequently asked questions.
-- **The Shore** – Introduces historic and cultural places across the region through an interactive map and curated resources. Includes featured community stories.
+- **The Shore** – Introduces the Eastern Shore's history, culture, and heritage through a collection of historical overview chapters. Topics include Indigenous history, European settlement, transportation, agriculture, community traditions, military history, and African American land heritage. Each chapter is maintained as an individual Markdown page in the pages directory.
 - **Community Engagement** – Describes why public participation matters, poses questions to help identify important places and underrepresented stories, and provides a way for community members to contribute to the study.
 
 The home page introduces the project and provides access to these sections. Site navigation and social media links are configured in `_data/settings.yml`.
@@ -60,38 +60,57 @@ The project is based on the **[Millennial Jekyll theme](https://github.com/LeNPa
 
 ## Repository Structure
 
+The repository is organized into several directories that control the website's content, appearance, and functionality.
+
 ```bash
-├── _data                      # Data files
-|  └── settings.yml            # Theme settings and custom text
-├── _includes                  # Theme includes
-├── _layouts                   # Theme layouts (see below for details)
-├── _posts                     # Where all your posts will go
-├── _sass                      # Folder containing SCSS files
-├── assets                     # Style sheets and images are found here
-|  ├── css                     # Style sheets go here
-|  |  └── main.scss            # Main SCSS file
-|  |  └── syntax.css           # Style sheet for code syntax highlighting
-|  └── img                     # Images go here
-├── pages                      # Category pages
-├── .gitignore                 # Excludes generated files and local development directories
-├── 404.md                     # Custom not-found page
-├── Gemfile                    # Ruby Gemfile for managing Jekyll plugins
-├── LICENSE.md                 # License for this theme
-├── README.md                  # Project documentation
-├── _config.yml                # Site build settings
-├── favicon.ico                # Website icon
-├── index.html                 # Home page
-├── millennial.gemspec         # Defines the theme and its Ruby dependencies
-└── rss-feed.xml               # Generates RSS 2.0 file which Jekyll points to
+├── _data
+│   └── settings.yml          # Navigation, social links, and theme settings
+├── _includes                 # Reusable website components
+│   ├── head.html             # Page metadata and linked resources
+│   ├── header.html           # Website header and navigation
+│   ├── footer.html           # Website footer
+│   └── featured-post.html    # Homepage feature cards
+├── _layouts                  # Templates controlling page structure
+│   ├── default.html          # Overall website layout
+│   ├── home.html             # Homepage layout
+│   ├── post.html             # Main section page layout
+│   └── page.html             # Individual chapter page layout
+├── _posts                    # Main website sections
+│   ├── 2026-10-29-the-study.md
+│   ├── 2026-10-29-the-shore.md
+│   └── 2026-10-29-engagement.md
+├── _sass                     # Theme styling files
+├── assets
+│   ├── css
+│   │   ├── main.scss         # Main custom stylesheet
+│   │   └── syntax.css        # Code syntax highlighting
+│   └── img                   # Website images
+├── pages                     # Individual historical overview chapters
+├── .gitignore                # Excludes generated files and local directories
+├── 404.md                    # Custom not-found page
+├── Gemfile                   # Ruby dependency configuration
+├── LICENSE.md                # MIT license for the theme
+├── README.md                 # Project documentation
+├── _config.yml               # Site-wide configuration
+├── favicon.ico               # Website icon
+├── index.html                # Homepage entry point
+├── millennial.gemspec         # Theme and Ruby dependencies
+└── rss-feed.xml              # Custom RSS feed template
 ```
+
+The `_posts/` directory contains the three primary website sections, while the `pages/` directory contains the individual historical overview chapters linked from The Shore page.
 
 ## Configuration
 
 ### Site Variables
 
-To change site build settings, edit the `_config.yml` file found in the root of your repository, which you can tweak however you like. More information on configuration settings and plugins can be found on [the Jekyll documentation site](https://jekyllrb.com/docs/configuration/). The _config.yml file controls the site's overall configuration, including its title, description, permalink structure, and Jekyll plugins. The _data/settings.yml file controls the navigation menu, social media links, and other theme-specific settings.
+The website's configuration is controlled primarily through two files:
 
-In the `settings.yml` file found in the `_data` folder, you will be able to customize your site settings, such as setting Disqus comments, Google Analytics, what shows up in your menu, and social media information.
+- **`_config.yml`** – Controls the overall Jekyll configuration, including the website title, description, permalink structure, and installed plugins. The site title and description are also used in the website's footer.
+
+- **`_data/settings.yml`** – Controls the website's navigation menu, social media links, email link, and other theme-specific settings, including Disqus and Google Analytics options.
+
+When updating navigation links, make sure the URL corresponds to the permalink of the appropriate page or post. Changes to the website's appearance should generally be made in `assets/css/main.scss` or the relevant files in `_sass/`.
 
 ### Posts
 
@@ -150,9 +169,29 @@ The homepage is generated automatically using the posts in the _posts directory.
 
 Do not assume that an image is free to reuse simply because it is available online. Confirm usage rights and retain any required attribution.
 
-### Updating the interactive map and engagement form
 
-The **Shore** section includes an interactive map, and the **Community Engagement** section includes an embedded contribution form. When updating either feature, preserve the provider's current embed code and confirm that the embedded content works on the live site. Test the page at desktop and mobile widths, and provide a meaningful heading or explanation so visitors understand what the embedded feature is for.
+### Updating the Engagement Form and Historical Chapters
+
+**Engagement Form**
+
+The Community Engagement page contains an embedded Microsoft Forms questionnaire that allows visitors to contribute information to the feasibility study.
+
+The form itself is managed through Microsoft Forms. To change its questions or response settings, edit the form through its Microsoft Forms account. The iframe embedded in `_posts/2026-10-29-engagement.md` controls how the form appears on the website.
+
+When replacing or updating the form, preserve the appropriate embed settings and verify that the form loads and accepts responses on the published website.
+
+**Historical Overview Chapters**
+
+The individual historical chapters linked from The Shore page are stored in the `pages/` directory.
+
+To update an existing chapter, edit its corresponding Markdown file. To add a new chapter:
+
+1. Create a new Markdown file in `pages/`.
+2. Include the appropriate front matter, including its title, layout, and permalink.
+3. Add a link to the new chapter in `_posts/2026-10-29-the-shore.md`.
+4. Check that the link works and that any included images display correctly on the published website.
+
+Each chapter should include meaningful alternative text for images and appropriate photo credits.
 
 ### Publishing Changes
 
