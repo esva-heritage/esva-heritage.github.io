@@ -5,11 +5,11 @@ category: page
 permalink: /myne-owne-ground/
 ---
 
-![COMPLETE ALT TEXT LATER](/assets/img/African-American-farmer.png)
+![Thelonius Cook crouches in a field at Treherneville Farm, tending to his crops](/assets/img/African-American-farmer.png)
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Image of African American farmer provided by Cara Burton
+    Photo credit: Image of Thelonius Cook at Treherneville Farm provided by Cara Burton
   </figcaption>
 </figure>
 
