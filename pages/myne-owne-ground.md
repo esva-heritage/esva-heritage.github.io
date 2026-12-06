@@ -3,6 +3,7 @@ layout: page
 title: "'Myne Owne Ground': African American Land Heritage"
 category: page
 permalink: /myne-owne-ground/
+author: "Cara Burton"
 ---
 
 ![Thelonius Cook crouches in a field at Treherneville Farm, tending to his crops](/assets/img/African-American-farmer.png)
