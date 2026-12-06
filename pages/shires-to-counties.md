@@ -23,8 +23,8 @@ The legacy of Virginia’s entail system is still seen today with a culture of g
 
 <div class="story-sources">
 
-<p>William Waller Hening, ed. The Statutes at Large; Being a Collection of All the Laws of Virginia. Vol. 3. Richmond: Franklin Press, 1823.</p>
-
 <p>John J. Zaborney, "The Domestic Slave Trade in Virginia," Encyclopedia Virginia, Virginia Humanities, last modified August 26, 2024, https://encyclopediavirginia.org/entries/slave-sales/.</p>
+
+<p>William Waller Hening, ed. The Statutes at Large; Being a Collection of All the Laws of Virginia. Vol. 3. Richmond: Franklin Press, 1823.</p>
 
 </div>
