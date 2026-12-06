@@ -6,11 +6,11 @@ permalink: /people-across-the-water/
 ---
 
 
-![COMPLETE ALT TEXT LATER](/assets/img/Gingaskin-plat.jpg)
+![Map of an 1813 subdivision plat showing individual lots outlined and labeled in cursive handwriting](/assets/img/Gingaskin-plat.jpg)
 
 <figure class="photo-credit">
   <figcaption>
-    Photo credit: Plat image provided by Cara Burton
+    Photo credit: Image of an 1813 subdivision plat provided by Cara Burton
   </figcaption>
 </figure>
 
