@@ -3,6 +3,7 @@ layout: page
 title: "Contact Between Two Waters: The Beginning of European Colonization"
 category: page
 permalink: /contact/
+author: "Cara Burton"
 ---
 
 **A Changing Landscape**
