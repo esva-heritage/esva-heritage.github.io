@@ -29,11 +29,7 @@ The Weirwood Fair was held in the second week of August and the third week in Ta
 
 <div class="story-sources">
 
-<p>Source 1 citation in your preferred format.</p>
-
-<p>Source 2 citation in your preferred format.</p>
-
-<p>Source 3 citation in your preferred format.</p>
+<p>James Egbert Mears, "The Eastern Shore of Virginia in the Nineteenth and Twentieth Centuries," in The Eastern Shore of Maryland and Virginia, ed. Charles B. Clark, vol. 2 (New York: Lewis Historical Publishing Company, 1950), 619.</p>
 
 </div>
 
