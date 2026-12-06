@@ -27,5 +27,17 @@ The Virginia legislature crafted a means to dissolve the reservation by apportio
 <iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUREZOSVMySU05VFRENTk5WlVTRkJHWENTVi4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
 
+### Sources
+
+<div class="story-sources">
+
+<p>Helen C. Rountree and Thomas E. Davidson, Eastern Shore Indians of Virginia and Maryland (Charlottesville: University Press of Virginia, 1997).</p>
+
+<p>Kirk Mariner, Slave and Free of Virginia's Eastern Shore: From the Revolution to the Civil War (Onancock, VA: Miona Publications, 2014), 68.</p>
+
+<p>Kirk Mariner, Slave and Free of Virginia's Eastern Shore: From the Revolution to the Civil War (Onancock, VA: Miona Publications, 2014), 70.</p>
+
+</div>
+
 
 
