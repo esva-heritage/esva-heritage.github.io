@@ -6,6 +6,9 @@ layout: default
   <h1>
     {{ page.title }}
   </h1>
+    {% if page.author %}
+    <p class="page-author">By {{ page.author }}</p>
+  {% endif %}
   <article>
     {{ content }}
   </article>
