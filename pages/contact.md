@@ -21,3 +21,17 @@ Every landscape changes over time with its geologic story.  The Shore’s change
 
 <iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=x4A0ewc3c0iLd-IWczplrHaY0myxQdJOknAKAbb4SUdUOUhaNVRGVzJUV0xCNFFCNzFSRUgxUUFVTy4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
+
+### Sources
+
+<div class="story-sources">
+
+<p>Source 1 citation in your preferred format.</p>
+
+<p>Source 2 citation in your preferred format.</p>
+
+<p>Source 3 citation in your preferred format.</p>
+
+</div>
+
+
