@@ -6,6 +6,14 @@ permalink: /transportation/
 author: "Cara Burton"
 ---
 
+![Historical image of the Chesapeake Bay and Bridge Tunnel](/assets/img/Chesapeake-Bay-and_Bridge-Tunnel.jpg)
+
+<figure class="photo-credit">
+  <figcaption>
+    Photo credit: Image of the Chesapeake Bay and Bridge Tunnel provided by the Alton Brooks Barnes Collection, courtesy of the Eastern Shore of Virginia Heritage Center
+  </figcaption>
+</figure>
+
 Note:  During the early 20th century, “cars” usually referred to train cars.  “Truck farming” is an old term used to describe produce farming, even before the motor truck was invented.
 
 In 1926, Henry A. Wise included observations about automobiles in his Peninsula Enterprise article comparing the agricultural census for the two counties, Accomack and Northampton.  “Reports frequently show that the automobile has displaced the horse and the census reports bear this out. Whether or not the decrease of horses in Accomack from 5231 to 4795 in 1920 can be traced entirely to the automobile is another question since the mules increased at the same time from 2973 to 4348, a loss of 436 horses but a gain of 1375 mules. Northampton's horses dropped from 2892 to 2,520, a loss of 372 horses but at the same time she only gained 397 mules, going from 1841 to 2238. Are there more tractors at work in Northampton than in Accomack and is it the tractor that is taking the place of the mule?” 
