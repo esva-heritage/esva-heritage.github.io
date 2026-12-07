@@ -6,7 +6,7 @@ permalink: /transportation/
 author: "Cara Burton"
 ---
 
-![Historical image of the Chesapeake Bay and Bridge Tunnel](/assets/img/Chesapeake-Bay-and_Bridge-Tunnel.jpg)
+![Historical image of the Chesapeake Bay and Bridge Tunnel](/assets/img/Chesapeake-Bay-and-Bridge-Tunnel.jpg)
 
 <figure class="photo-credit">
   <figcaption>
