@@ -25,7 +25,7 @@ In the eighteenth century, “the Gingaskin Indians became somewhat more anglici
 
 The Virginia legislature crafted a means to dissolve the reservation by apportioning the reservation to “full-blooded” Gingaskins.  “By July 11, 1814, the Gingaskin [Reservation] had been divided into lots of 25.5 acres each and distributed among 27 families and individuals who were judged to be sufficiently ‘Indian.’  Once they owned their individual lots, the Gingaskin Indians were officially detribalized and legally on their own.  Land that was formerly untaxed was now taxable.  Far more important to neighboring whites, it was now saleable.”
 
-![Historical illustration of European colonial settlers meeting and exchanging goods with a group of Native American people, with the two groups standing face to face in an outdoor setting](/assets/img/Thomas-Savage.JPG)
+![Historical illustration of European colonial settlers meeting and exchanging goods with a group of Native American people, with the two groups standing face to face in an outdoor setting](/assets/img/Thomas-Savage.jpg)
 
 <figure class="photo-credit">
   <figcaption>
