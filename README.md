@@ -35,6 +35,8 @@ This repository contains the source code and content for the Eastern Shore of Vi
 
 The website is intended to help residents, organizations, visitors, and other stakeholders learn about the study, explore the region's historic and cultural resources, and contribute local knowledge. It highlights the relationship between heritage conservation, community identity, and locally informed economic development.
 
+This website was developed as part of the University of Virginia's PLAC 4010 capstone project in collaboration with the Eastern Shore of Virginia Tourism Commission and the ESVA Chamber. The project was completed by students Omer Aziz-Quintana, Bidushi Basnet, Daniel Fleming, and Katherine Williams, under the guidance of Professor Barbara Brown Wilson. The website is intended to serve as a public-facing resource for the Eastern Shore of Virginia National Heritage Area feasibility study.
+
 **Project status:** The website documents an ongoing feasibility study. It does not indicate that the Eastern Shore of Virginia has already been designated as a National Heritage Area. Designation requires additional steps beyond the feasibility study, including federal legislation.
 
 ## Website Sections
@@ -209,6 +211,7 @@ layout: page
 title: "New Historical Chapter"
 category: page
 permalink: /new-historical-chapter/
+author: "author name"
 ---
 ```
 
