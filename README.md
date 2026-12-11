@@ -161,11 +161,13 @@ The homepage is generated automatically using the posts in the _posts directory.
 3. Write useful alternative text that conveys the image's relevant content. Avoid using a filename or generic wording as the description. 
 4. Add a visible photo credit near the image when a credit is required. Include the photographer, organization, archive, or other source as appropriate, and make sure the credit is accurate. The code for the photo credit goes as follows:
 
+```
  <figure class="photo-credit">
   <figcaption>
     Photo credit: Image provided by the appropriate organization.
   </figcaption>
 </figure>
+```
 
 5. Check that the image loads on the published website and that it displays properly on mobile and desktop screens.
 
