@@ -6,7 +6,7 @@ permalink: /defense/
 author: "Cara Burton"
 ---
 
-![Wallops Flight Facility command center with approximately 13 people seated at computer workstations, monitoring individual screens as large overhead displays show data, maps, and other visual information](/assets/img/Wallops-Flight-Facility-1988.png)
+![Wallops Flight Facility command center with approximately 13 people seated at computer workstations, monitoring individual screens as large overhead displays show data, maps, and other visual information](/assets/img/Wallops-Flight-Facility-1988.jpg)
 
 <figure class="photo-credit">
   <figcaption>
